@@ -1,0 +1,1 @@
+Aelib is a library of Digital Assets, Presets and Scripts for SideFX Houdini.
